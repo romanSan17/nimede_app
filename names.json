@@ -1,0 +1,42 @@
+{
+    "dim2": {
+        "dim3": [
+            {
+                "@attributes": {
+                    "id": "1"
+                },
+                "name": "Alex",
+                "gender": "M",
+                "native": "Алексей",
+                "foreign": "Alex"
+            },
+            {
+                "@attributes": {
+                    "id": "2"
+                },
+                "name": "Mary",
+                "gender": "F",
+                "native": "Мария",
+                "foreign": "Mary"
+            },
+            {
+                "@attributes": {
+                    "id": "3"
+                },
+                "name": "Lee",
+                "gender": "M",
+                "native": "Ли",
+                "foreign": "Lee"
+            },
+            {
+                "@attributes": {
+                    "id": "4"
+                },
+                "name": "Tom",
+                "gender": "M",
+                "native": "Том",
+                "foreign": "Tom"
+            }
+        ]
+    }
+}
